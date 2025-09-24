@@ -1,0 +1,7 @@
+- The documentation relies on a few Doxygen keywords
+- Simple functions (getter, setter...) do not require documentation
+- Every other function should include
+  - `@brief`
+  - `@return` if is not void
+  - `@param` for each param, with details about requirements or expected format
+  - `@throw` when throws an Exception
