@@ -5,6 +5,9 @@
   - best practices from [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
 
 - As for clang-format, it can be configured via a `.clang-tidy` file at the root of the project
+- Desactivate a check
+  - globally by adding `-` prefix to the check in `.clang-tidy`
+  - once inline by adding a `// NOLINT(<rule>)` in the code
 
 clang-tidy is slower than cppcheck but is more accurate
 
