@@ -11,15 +11,21 @@
 
 clang-tidy is slower than cppcheck but is more accurate
 
-A compilation database can be generated with bear
+## Compilation database
+
+clang-tidy and clangd need a compilation database `compile_commands.json` to trace back the flags and includes used at each file compilation
+
+### Using scan-build
 
 ```bash
-git clone https://github.com/rizsotto/Bear.git
-cd Bear
-cmake -S . -B build -DCMAKE_INSTALL_PREFIX=$HOME/.local
-cmake --build build
-cmake --install build
+pip install scan-build
+
+# add PATH - update path with something like /home/<user>/.local/bin'
+export PATH=$PATH:<path>
 ```
+
+Generate the compilation database with `intercept-build make <target>`
+
 # Important checks
 
 ## bugprone
