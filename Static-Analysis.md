@@ -1,3 +1,13 @@
+# Clangd
+
+We have a `.clangd` file mirroring clang tidy check.
+On top of that, we use clangd on our IDE (vscode or nvim) as a linter.
+
+We didn't manage to get reliable lints on vscode for unused headers.
+An alternative would be [Include What You Use - IWYU](https://github.com/include-what-you-use/include-what-you-use)
+
+# Clang tidy
+
 - [clang-tidy](https://clang.llvm.org/extra/clang-tidy/) is a static analysis tool which goes beyond a format linter and can help finding bugs and performance issue. The main check categories are
   - bugprone : suspicious casts, invalid/dangling pointers...
   - performance : unnecessary copy, ...
@@ -26,7 +36,7 @@ export PATH=$PATH:<path>
 
 Generate the compilation database with `intercept-build make <target>`
 
-# Important checks
+# Clang tidy checks 
 
 ## bugprone
 - `bugprone-assignment-in-if-condition` [link](https://clang.llvm.org/extra/clang-tidy/checks/bugprone/assignment-in-if-condition.html)
