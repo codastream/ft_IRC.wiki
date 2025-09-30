@@ -61,15 +61,26 @@ git commit -m "<tag> msg"
 git push origin feature/<name>
 ```
 
-## Pull requests
+## Step 4 - Pull requests
 - all changes to `main` should go through a pull request
 - in some exceptional cases (hotfix) it is tolerated to push directly to main
 
 On Gihub fork repo
 - click « Compare & pull request »
 - ask for review
+- delete branch
 
 # Project and issues
+
+## Milestones
+We defined following milestones for the project
+- all mandatory features done
+- clean code
+  - all static checks
+  - format
+  - no comment
+  - documentation Doxuygen
+- bonus done
 
 # Misc
 
