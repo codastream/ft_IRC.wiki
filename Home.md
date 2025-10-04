@@ -1,8 +1,12 @@
 Welcome to the ft_IRC wiki!
-
-# [[Architecture]]
-# [[Workflow]]
-# [[Norm]]
-# [[Static Analysis]]
-# [[Documentation]]
-# [[Testing]]
+# Project overview
+## [[Requisites]]
+## [[Architecture]]
+# Project management
+## [[Workflow]]
+# Quality
+## [[Logging]]
+## [[Norm]]
+## [[Static Analysis]]
+## [[Documentation]]
+## [[Testing]]
