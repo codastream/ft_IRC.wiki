@@ -1,3 +1,5 @@
+# Class diagram
+
 # Flow chart
 
 ```mermaid
