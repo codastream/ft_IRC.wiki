@@ -13,7 +13,9 @@ ex from Hexchat `DCC SEND ray.png 199 0 888645 63`
   - reserved
   - filesize in bytes
   - port that sender is listening on
-
+#### Bot
+- generate varous kind of replies through Ollama server
+[[Ollama bot]]
 # Project management
 ## [[Workflow]]
 # Quality
