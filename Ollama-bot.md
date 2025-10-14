@@ -22,6 +22,10 @@ Check that Ollama server is listening from all hosts
 
 Possibly install ufw and allow 11434
 
+### Command
+
+BOT <persona> #chan <prompt>
+
 ### Test the API
 
 https://docs.ollama.com/api
