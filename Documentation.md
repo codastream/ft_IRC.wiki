@@ -6,6 +6,7 @@
   - `@param` for each param, with details about requirements or expected format
   - `@throw` when throws an Exception
 - and possibly
+  - `@remark`, `@warning`
   - `@class`, `@struct`, `@enum` - 
   - `@details`
   - `@param[out]` if it is a pointer or reference being used as a return value
